@@ -40,7 +40,9 @@
   ```
 
 * **安装开发工具 IDE**
-
+ 
+  - [WorkBuddy](https://www.workbuddy.cn/)
+  - [TRAE SOLO CN](https://trae.cn/) 
   - [Visual Studio Code](https://code.visualstudio.com/)
   - [Atom](https://atom.io/)
   - [Atom IDE](https://ide.atom.io/)
@@ -82,6 +84,21 @@
 
 ## 学习资料
 
+- 提示词集锦
+  * 给你一个可以直接用的提示词：
+    ```
+    请在当前项目中集成 Galaxy UI 库（GitHub: Cksunandh/galaxy，基于 Uiverse.io 的 3000+ 开源 UI 元素）。
+    要求：
+    1、通过 npm 安装依赖并导入；
+    2、按项目框架（React/Vue/HTML）选择对应组件；
+    3、实现一键调用和部署；
+    4、接入 Figma 并验证按钮、卡片、表单等组件正常渲染。
+    ```
+    如果你的项目是纯前端，也可以简化为："安装 galaxy ui 库，导入按钮和卡片组件，配置 Figma 同步，跑通 dev 环境。"
+    Galaxy 的 GitHub 仓库是 https://github.com/uiverse/galaxy ，官网和在线预览在 https://uiverse.io 。
+
+
+
 - 0⃣️
   * Code Guide     : http://alloyteam.github.io/CodeGuide/
   * jQuery         : https://learn.jquery.com/
@@ -90,7 +107,6 @@
     * Parcel       : https://en.parceljs.org/getting_started.html
   * Material Design: https://material.io/
   * Ant Design     : https://ant.design
-  * Svelte         : https://www.sveltejs.cn/
 
 - 🔰
   - Vue.js
@@ -100,6 +116,7 @@
     * uni-app   : https://uniapp.dcloud.io/
     * Quasar    : https://quasar.dev
     * Quasar(zh): http://www.quasarchs.com/
+    * NUXT      : https://nuxt.com/ (The Full-Stack Vue Framework)
 
   - Vue UI
     - Mobile Only
@@ -152,6 +169,8 @@
     * React全家桶实战    : https://github.com/Juliiii/React-Cnode
     * Create React App : https://facebook.github.io/create-react-app/  
     * React Starter Kit: https://reactstarter.com/
+    * [NEXT.JS]: https://nextjs.org/
+    * NEXT.JS. : https://www.nextjs.cn/ (这是一个用于 生产环境的React 框架)
 
   - Mobile Only
     * React Native: http://facebook.github.io/react-native/
@@ -236,6 +255,12 @@
     * ZUI        : http://zui.sexy/
     * H-ui       : http://www.h-ui.net/
     * AT UI      : https://at-ui.github.io/at-ui
+ 
+  - Html
+    - [NEXT.JS]: https://nextjs.org/
+    - NEXT.JS  : https://www.nextjs.cn/ (这是一个用于 生产环境的React 框架)
+    - SVELTE   : https://svelte.dev/
+    - NUXT     : https://nuxt.com/ (The Full-Stack Vue Framework)
 
   - 💬 [微信页面]
     - JqWeUI   : http://jqweui.com/
@@ -246,10 +271,10 @@
     - MPX      : https://didi.github.io/mpx/
 
 - Css
-  - PureCss: https://purecss.io/start/
-  - tailwindcss: https://tailwindcss.com/
-  - Bulma  : https://bulma.io/
-  - PostCSS: https://postcss.org/
+  - PureCss.   : https://purecss.io/start/
+  - TailwindCSS: https://tailwindcss.com/
+  - Bulma      : https://bulma.io/
+  - PostCSS    : https://postcss.org/
 
 - 🔧
   - underscore  : http://underscorejs.org
@@ -265,7 +290,6 @@
   - Orion         : https://orionhub.org/
   - APICloud      : http://www.apicloud.com/  
   * React-desktop : http://reactdesktop.js.org/
-
 
 - 资源
   - 掘金     : https://juejin.im/  
@@ -291,6 +315,7 @@
   - web-starter-kit  : https://github.com/google/web-starter-kit
   - Backbone.js      : http://backbonejs.org/
   - Ember.Js         : https://emberjs.com/
+  - shadcn/ui        : https://ui.shadcn.com/ (组件源码（按需复制到 components/ui/）)
   - Foundation       : https://foundation.zurb.com/sites/docs
   - Native Javascript: https://www.nativescript.org/
   - Polymer          : https://www.polymer-project.org
@@ -299,6 +324,11 @@
   - PM2 Runtime      : https://pm2.io/
   - FIS              : https://github.com/fis-dev/fis
   - WEEX             : http://weex.incubator.apache.org/
+
+
+## Server
+  - Nitro: https://nitro.build/ (Build Servers)
+
 
 ## Faq
   - How to run things locally: https://threejs.org/docs/index.html#manual/en/introduction/How-to-run-things-locally
